@@ -94,6 +94,8 @@
   </Settings>
   <VirtualDirectory Name="src">
     <VirtualDirectory Name="Source Files">
+      <File Name="Arbol.cpp"/>
+      <File Name="NodoArbol.cpp"/>
       <File Name="Controlador.cpp"/>
       <File Name="Lista.cpp"/>
       <File Name="NodoLista.cpp"/>
@@ -104,6 +106,8 @@
       <File Name="NodoPila.cpp"/>
     </VirtualDirectory>
     <VirtualDirectory Name="Header Files">
+      <File Name="Arbol.hpp"/>
+      <File Name="NodoArbol.hpp"/>
       <File Name="Controlador.hpp"/>
       <File Name="Lista.hpp"/>
       <File Name="Cola.hpp"/>
@@ -115,4 +119,6 @@
     </VirtualDirectory>
     <File Name="main.cpp"/>
   </VirtualDirectory>
+  <Dependencies Name="Debug"/>
+  <Dependencies Name="Release"/>
 </CodeLite_Project>
