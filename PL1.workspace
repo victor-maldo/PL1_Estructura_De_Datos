@@ -1,14 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <CodeLite_Workspace Name="PL1" Database="" Version="10000">
-  <Project Name="Gestion" Path="Prueba/Prueba.project" Active="Yes"/>
+  <Project Name="Gestion" Path="Prueba/Prueba.project" Active="No"/>
+  <Project Name="PECLMaldonadoSanchezVictor" Path="../../../Desktop/PECLMaldonadoSanchezVictor/PECLMaldonadoSanchezVictor.project" Active="Yes"/>
   <BuildMatrix>
     <WorkspaceConfiguration Name="Debug">
       <Environment/>
       <Project Name="Gestion" ConfigName="Debug"/>
+      <Project Name="PECLMaldonadoSanchezVictor" ConfigName="Debug"/>
+      <Project Name="PECLMaldonadoSanchezVictor" ConfigName="Debug"/>
     </WorkspaceConfiguration>
     <WorkspaceConfiguration Name="Release">
       <Environment/>
       <Project Name="Gestion" ConfigName="Release"/>
+      <Project Name="PECLMaldonadoSanchezVictor" ConfigName="Release"/>
+      <Project Name="PECLMaldonadoSanchezVictor" ConfigName="Release"/>
     </WorkspaceConfiguration>
   </BuildMatrix>
 </CodeLite_Workspace>

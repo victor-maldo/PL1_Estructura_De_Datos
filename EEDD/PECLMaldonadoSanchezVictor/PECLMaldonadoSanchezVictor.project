@@ -94,6 +94,8 @@
   </Settings>
   <VirtualDirectory Name="src">
     <VirtualDirectory Name="Source Files">
+      <File Name="NodoArbol.cpp"/>
+      <File Name="Arbol.cpp"/>
       <File Name="Cola.cpp"/>
       <File Name="Controlador.cpp"/>
       <File Name="Lista.cpp"/>
@@ -104,6 +106,8 @@
       <File Name="Pila.cpp"/>
     </VirtualDirectory>
     <VirtualDirectory Name="Header Files">
+      <File Name="NodoArbol.hpp"/>
+      <File Name="Arbol.hpp"/>
       <File Name="Pila.hpp"/>
       <File Name="Paciente.hpp"/>
       <File Name="NodoPila.hpp"/>
