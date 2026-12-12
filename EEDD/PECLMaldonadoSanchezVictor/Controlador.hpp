@@ -4,6 +4,7 @@
 #include "Pila.hpp"
 #include "Cola.hpp"
 #include "Lista.hpp"
+#include "Arbol.hpp"
 
 class Controlador
 {
@@ -30,6 +31,17 @@ public:
 	void muestraPacientesApendicitis();
 	void muestraPacientesHernias();
 	void buscarPacientes();
+	int pacientesEnArbol();
+	void crearYDibujarArbol();       // Opción M
+	void muestraApendicitisArbol();  // Opción N
+	void muestraHerniasArbol();      // Opción O
+	void muestraArbolInorden();      // Opción P
+	void buscarExtremosArbol();      // Opción Q
+	void contarImparesArbol();       // Opción R
+	void muestraHojasArbol();        // Opción T
+	void eliminarPacienteArbol();    // Opción U
+	
+	
 	void reiniciar();
 	
 private:
@@ -49,6 +61,8 @@ private:
 	
 	bool idUsado[100];      
 	bool habUsada[300];     
+	
+	Arbol arbolPacientes;
 };
 
 #endif

@@ -5,7 +5,7 @@
 
 #include <string>
 #include <vector>
-#include <algothim>
+#include <algorithm>
 using namespace std;
 
 class Arbol

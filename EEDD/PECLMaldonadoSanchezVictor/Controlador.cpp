@@ -225,6 +225,90 @@ void Controlador::buscarPacientes()
 	}
 }
 
+int Controlador::pacientesEnArbol(){
+	return arbolPacientes.contarNodos();
+}
+
+void Controlador::crearYDibujarArbol(){
+	while(!quirofanoApendicitis.esVacia()){
+		arbolPacientes.insertar(quirofanoApendicitis.extraerPrimero());
+	}
+	while(!quirofanoHernias.esVacia()){
+		arbolPacientes.insertar(quirofanoHernias.extraerPrimero());
+	}
+	arbolPacientes.dibujar();
+}
+
+void Controlador::muestraHerniasArbol(){
+	std::cout << "Pacientes con hernias en el arbol (orden ascendente):\n";
+	arbolPacientes.mostrarHernias();
+}
+
+void Controlador::muestraApendicitisArbol(){
+	std::cout << "Pacientes con apendicitis en el arbol (orden ascendente):\n";
+	arbolPacientes.mostrarApendicitis();
+}
+
+void Controlador::muestraArbolInorden(){
+	std::cout << "Todos los pacientes en el arbol (inorden)\n";
+	arbolPacientes.mostrarInorden();
+}
+
+void Controlador::buscarExtremosArbol(){
+	
+	Paciente* minA = arbolPacientes.menorApendicitis();
+	Paciente* maxA = arbolPacientes.mayorApendicitis();
+	Paciente* minH = arbolPacientes.menorHernias();
+	Paciente* maxH = arbolPacientes.mayorHernias();
+	
+	if(!minA){
+		std::cout << "No hay pacientes con apendicitis en el arbol.\n";
+	} else{
+		std::cout << "Apendicitis - Habitacion menor -> ";
+		minA->mostrar();
+		std::cout << "Apendicitis - Habitacion mayor -> ";
+		maxA->mostrar();
+	}
+	
+	if(!minH){
+		std::cout << "No hay pacientes con hernias en el arbol.\n";
+	} else{
+		std::cout << "Hernias - Habitacion menor -> ";
+		minH->mostrar();
+		std::cout << "Hernias - Habitacion mayor -> ";
+		maxH->mostrar();
+	}
+}
+
+void Controlador::contarImparesArbol(){
+	std::cout << "Numero de pacientes en el arbol con habitacion impar: " << arbolPacientes.contarImpares() << "\n";
+}
+
+void Controlador::muestraHojasArbol(){
+	std::cout << "Pacientes almacenados en nodos hoja:\n";
+	arbolPacientes.mostrarHojas();
+}
+
+void Controlador::eliminarPacienteArbol(){
+	if(arbolPacientes.esVacio()){
+		std::cout << "El arbol esta vacio.\n";
+		return;
+	}
+	arbolPacientes.dibujar();
+	int hab;
+	std::cout << "Indique el numero de habitacion del paciente que desea eliminar: ";
+	std::cin >> hab;
+	
+	if(arbolPacientes.eliminar(hab)){
+		std::cout << "Paciente de la habitacion " << hab << " eliminado correctamente.\n";
+		arbolPacientes.dibujar();
+	}else{
+		std::cout << "No existe ningun paciente en la habitacion " << hab << ".\n";
+	}
+}
+
+
+
 void Controlador::reiniciar()
 {
 	pilaPacientes.vaciar();
@@ -238,6 +322,8 @@ void Controlador::reiniciar()
 	contadorIdHernias = 51;
 	contadorHabApendicitis = 101;
 	contadorHabHernias = 201;
+	
+	arbolPacientes.vaciar();
 
 	for(int i = 0; i < 100; i++)        
 		idUsado[i] = false;
